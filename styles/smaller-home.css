@@ -1,0 +1,56 @@
+/* smaller.css - mobile and medium screen overrides */
+/* smaller.css - mobile and medium screen overrides */
+@media (max-width: 1000px){
+  :root{--max-width:900px}
+  .auth-grid{grid-template-columns:1fr 320px}
+  .metrics-grid{grid-template-columns:repeat(2,1fr)}
+  .cards-grid{grid-template-columns:repeat(2,1fr)}
+  .nav-toggle{display:block}
+  .main-nav{display:none}
+  .brand .logo{height:36px}
+}
+
+@media (max-width: 520px){
+  :root{--max-width:420px}
+  .auth-grid{grid-template-columns:1fr}
+  .metrics-grid{grid-template-columns:1fr}
+  .cards-grid{grid-template-columns:1fr}
+  .hero img{height:160px;object-fit:cover}
+  .logo{height:34px}
+  .nav-toggle{display:block}
+  .form-actions{flex-direction:column}
+}
+
+/* accessibility focus states */
+a:focus, button:focus, input:focus{outline:3px solid rgba(212,175,55,0.28);outline-offset:2px}
+
+/* small utility spacing for mobile */
+.container{padding-left:0.8rem;padding-right:0.8rem}
+
+/* SOCIAL SECTION */
+.social-links {
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+  margin-top: 1rem;
+}
+
+.social-links a img {
+  color: white;
+  width: 32px;
+  height: 32px;
+  filter: brightness(0);
+  transition: transform 0.3s;
+}
+
+.social-links a img:hover {
+  transform: scale(1.1);
+}
+
+/* FOOTER */
+footer {
+  background-color: #1e3a5f;
+  color: white;
+  text-align: center;
+  padding: 1.2rem 0.5rem;
+}

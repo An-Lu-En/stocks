@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Browse stock instruments with filtering and detailed views">
+    <meta name="author" content="Annalucia Awa">
+    <title>LuciaExchange - Stocks</title>
+
+    <link rel="icon" href="images/preview.png" type="image/x-icon">
+
+    <meta property="og:title" content="LuciaExchange — Stocks">
+    <meta property="og:description" content="Browse stocks, search, filter and view instrument details.">
+    <meta property="og:image" content="https://an-lu-en.github.io/stock/images/preview.png">
+    <meta property="og:url" content="https://an-lu-en.github.io/stock/home.html">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="LuciaExchange - Home">
+    <meta property="og:locale" content="en_US">
+
+    <link rel="stylesheet" href="styles/smaller-home.css" media="screen and (max-width: 768px)">
+    <link rel="stylesheet" href="styles/larger-home.css" media="screen and (min-width: 769px)">
+
+    <script type="module" src="scripts/main.js"></script>
+
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@300;400;600&family=Fira+Code:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="site-header">
+        <div class="container header-inner">
+            <a class="brand" href="index.html"><img src="images/invest.jpg" alt="LuciaExchange logo" class="logo"></a>
+
+            <nav class="main-nav" id="mainNav">
+                <a href="index.html">Dashboard</a>
+                <a href="stocks.html" aria-current="page">Stocks</a>
+                <a href="reports.html">Reports</a>
+                <a href="admin.html">Administration</a>
+            </nav>
+
+            <button id="navToggle" class="nav-toggle" aria-controls="mainNav" aria-expanded="false">☰</button>
+        </div>
+    </header>
+
+    <main class="container">
+        <section class="controls">
+            <input id="search" type="search" placeholder="Search by symbol or company" aria-label="Search stocks">
+            <select id="sectorFilter" aria-label="Filter by sector">
+                <option value="">All sectors</option>
+            </select>
+        </section>
+
+        <section class="table-wrap">
+            <table class="stocks-table" id="stocksTable">
+                <caption>Stocks — symbol, company, price, change and actions</caption>
+                <thead>
+                <tr><th>Symbol</th><th>Company</th><th>Price</th><th>Change</th><th>Actions</th></tr>
+                </thead>
+                <tbody></tbody>
+            </table>
+        </section>
+
+        <div id="modalRoot"></div>
+    </main>
+
+    <footer class="site-footer">
+        <div class="social-links">
+            <a href="https://facebook.com" target="_blank" rel="noopener">
+                <img src="images/facebook.svg" alt="Facebook">
+            </a>
+            <a href="https://twitter.com" target="_blank" rel="noopener">
+                <img src="images/twitter.svg" alt="Twitter">
+            </a>
+            <a href="https://instagram.com" target="_blank" rel="noopener">
+                <img src="images/instagram.svg" alt="Instagram">
+            </a>
+            <a href="https://linkedin.com" target="_blank" rel="noopener">
+                <img src="images/linkedin.svg" alt="LinkedIn">
+            </a>
+            <a href="https://github.com" target="_blank" rel="noopener">
+                <img src="images/github.svg" alt="GitHub">
+            </a>
+        </div>
+
+        <p>© <span id="currentyear"></span> LuciaExchange - Nigeria.</p>
+            <p>Last Updated: <span id="lastmodified"></span></p>
+    </footer>
+</body>
+</html>

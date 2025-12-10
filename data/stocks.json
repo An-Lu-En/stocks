@@ -1,0 +1,23 @@
+{
+  "stocks": [
+    {"symbol":"LUX","company":"Luxor Holdings","price":125.45,"change":1.25,"sector":"Finance","country":"US","description":"Leading regional investment firm."},
+    {"symbol":"TRAD","company":"Tradify Inc","price":43.12,"change":-0.32,"sector":"Technology","country":"UK","description":"Cloud trade analytics platform."},
+    {"symbol":"AGRI","company":"AgriWorks Ltd","price":7.03,"change":0.5,"sector":"Consumer","country":"NG","description":"Agricultural supply chain solutions."},
+    {"symbol":"ENER","company":"EnerGen","price":88.90,"change":2.1,"sector":"Energy","country":"US","description":"Renewable energy developer."},
+    {"symbol":"HEAL","company":"Healix","price":24.00,"change":-1.10,"sector":"Healthcare","country":"DE","description":"Biotech and health services."},
+    {"symbol":"RTEC","company":"R-Tech Robotics","price":210.34,"change":0.85,"sector":"Technology","country":"JP","description":"Industrial automation and robotics."},
+    {"symbol":"FOOD","company":"Foodie Brands","price":15.12,"change":0.2,"sector":"Consumer","country":"US","description":"Fast-casual restaurant chain."},
+    {"symbol":"TRNS","company":"TransLog","price":9.87,"change":-0.6,"sector":"Transport","country":"US","description":"Logistics and freight solutions."},
+    {"symbol":"MEDIA","company":"MediaWorks","price":52.10,"change":1.4,"sector":"Media","country":"UK","description":"Digital media and streaming."},
+    {"symbol":"FINX","company":"FinX Solutions","price":33.42,"change":0.05,"sector":"Finance","country":"US","description":"Fintech payment rails."},
+    {"symbol":"EDU","company":"Edulink","price":12.75,"change":-0.25,"sector":"Education","country":"IN","description":"E-learning and certification."},
+    {"symbol":"BIOC","company":"BioCore","price":78.20,"change":2.5,"sector":"Healthcare","country":"US","description":"Pharma research company."},
+    {"symbol":"MINE","company":"MineralWorks","price":6.33,"change":-0.9,"sector":"Materials","country":"ZA","description":"Mining and commodities."},
+    {"symbol":"RENT","company":"RentCo","price":4.55,"change":0.15,"sector":"Real Estate","country":"US","description":"Property rental management."},
+    {"symbol":"CONS","company":"Constra Ltd","price":18.99,"change":0.8,"sector":"Construction","country":"BR","description":"Infrastructure and construction."}
+  ],
+  "reports": [
+    {"id":"r1","title":"Daily Sales Summary","summary":"Sales and trade volume summary for the last 24 hours.","type":"sales"},
+    {"id":"r2","title":"Administration Activity","summary":"Recent admin logins and configuration changes.","type":"admin"}
+  ]
+}

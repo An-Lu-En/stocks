@@ -1,0 +1,134 @@
+/* larger.css - primary desktop styles and variables (complete) */
+:root{
+  --primary-color: #1e3a5f; /* navy */
+  --accent: #d4af37; /* gold */
+  --bg: #f4f4f4; /* light slate */
+  --card: #ffffff;
+  --muted: #6b7280;
+  --dark-accent: #2a4a6f;
+  --radius: 12px;
+  --max-width: 1100px;
+  --primary-font: 'Bricolage Grotesque', sans-serif;
+  --body-font: 'Open Sans', sans-serif;
+  --mono-font: 'Fira Code', monospace;
+}
+
+*{box-sizing:border-box}
+html,body{height:100%;margin:0;background:var(--bg);color:#081223;font-family:var(--body-font);}
+.container{max-width:var(--max-width);margin:0 auto;padding:1rem}
+.center{text-align:center}
+
+/* header */
+.site-header{background:linear-gradient(90deg,var(--primary-color),var(--dark-accent));color:#fff;padding:.8rem 0}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem}
+.brand{display:flex;align-items:center;gap:.5rem;text-decoration:none;color:inherit}
+.logo{height:42px}
+.main-nav{display:flex;gap:1rem;align-items:center}
+.main-nav a{color:rgba(255,255,255,0.95);text-decoration:none;padding:.4rem .8rem;border-radius:8px}
+.main-nav a[aria-current="page"], .main-nav a:hover{background:rgba(255,255,255,0.06)}
+.nav-toggle{display:none;background:none;border:0;color:white;font-size:1.2rem}
+
+/* hero */
+.hero img{width:100%;height:auto;border-radius:12px;margin-bottom:.6rem}
+.lead{color:var(--muted)}
+
+/* grid */
+.auth-grid{display:grid;grid-template-columns:1fr 360px;gap:1rem;align-items:start;margin-top:1rem}
+.card{background:var(--card);border-radius:var(--radius);padding:1rem;box-shadow:0 8px 24px rgba(8,8,20,0.06)}
+.login-card{max-width:420px}
+.about-card{font-size:.95rem}
+
+/* forms */
+form label{display:block;margin-top:.75rem;font-weight:600}
+input[type=text], input[type=password], input[type=number], select{width:100%;padding:.6rem;margin-top:.25rem;border:1px solid #e6e6e6;border-radius:8px}
+.form-actions{display:flex;gap:.5rem;margin-top:.8rem}
+.btn{background:var(--primary-color);color:white;padding:.5rem .9rem;border-radius:10px;border:0;cursor:pointer}
+.btn.secondary{background:transparent;border:1px solid rgba(255,255,255,0.12);color:var(--primary-color)}
+
+/* dashboard */
+.metrics-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin:1rem 0}
+.cards-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem}
+.list{list-style:none;padding:0;margin:0}
+.cards-grid .card{padding:.8rem}
+
+/* watchlist */
+.watchlist .list-item{display:flex;justify-content:space-between;padding:.6rem;border-bottom:1px solid #f1f1f1}
+
+/* table */
+.table-wrap{overflow:auto}
+.stocks-table{width:100%;border-collapse:collapse;background:transparent}
+.stocks-table th, .stocks-table td{padding:.6rem;border-bottom:1px solid #e6e6e6;text-align:left}
+.stocks-table tr:nth-child(even){background:#fafafa}
+
+/* small utilities */
+.muted{color:var(--muted)}
+.small{font-size:.9rem}
+.center{display:flex;justify-content:center;align-items:center}
+.card .small{margin-top:.5rem}
+
+/* modal styles (will be injected/used by modal.mjs) */
+.dialog-backdrop{position:fixed;inset:0;background:rgba(0,0,0,0.45);display:flex;align-items:center;justify-content:center;z-index:9999}
+.dialog{background:var(--card);border-radius:10px;max-width:760px;padding:1rem;box-shadow:0 12px 40px rgba(10,10,30,0.2)}
+
+/* utilities */
+.hidden{display:none}
+.mono{font-family:var(--mono-font)}
+
+/* responsive helpers for desktop */
+@media (min-width:1200px){
+  .container{padding:1.6rem}
+}
+
+.site-footer {
+  justify-content: center;
+}
+
+.social-links {
+  color: white;
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+  margin-top: 1rem;
+}
+
+.social-links a img {
+  
+  width: 32px;
+  height: 32px;
+  filter: brightness(0);
+  transition: transform 0.3s;
+}
+
+.social-links a img:hover {
+  transform: scale(1.1);
+}
+
+footer {
+  background-color: #1e3a5f;
+  color: white;
+  text-align: center;
+  padding: 1.5rem;
+}
+
+footer .socials {
+  display: flex;
+  justify-content: center;
+  gap: 1.5rem;
+  margin-bottom: 1rem;
+}
+
+footer .socials img {
+  width: 30px;
+  height: 30px;
+  filter: brightness(0) invert(1);
+  transition: transform 0.3s;
+}
+
+footer .socials img:hover {
+  transform: scale(1.2);
+}
+
+footer p {
+  margin: 0.3rem 0;
+  font-size: 1rem;
+}
